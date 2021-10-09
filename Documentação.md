@@ -81,8 +81,23 @@ Em questões de viabilidade técnica e econômica ele se prova totalmente viáve
 
 Ao iniciar a etapa de analise do sistema começamos com o DHF e após isso com a analise essencial, com ela seguimos dois modelos de três etapas cada, sendo eles o modelo ambiental e o modelo estrutural.
 
-### DHF:
+**DHF:**
 Ao iniciar as analises e prototipação, fizemos um DHF do sistema pra poder termos uma base dos serviços, pessoas e controles que nosso sistema tera que cobrir, e temos aqui abaixo o DHF do sistema.
+
+![](https://github.com/Crown32/Onsular/blob/master/wiki_images/Diagram.png)
+
+### Modelo Ambiental
+
+**Declaração de objetivos**
+
+No início da declaração de objetivos, para tornar mais simples, criamos uma sigla para nosso sistema que ira compor todos os processos e ser o cerne da Onsular, o O.T.S  ou Online Teaching System que se traduzido significa, sistema de ensino online, e abaixo temos a declaração em si.
+
+_“O OTS visa auxiliar nas atividades acadêmicas de uma escola. Para isso irá processar dados dos alunos, professores, turmas, disciplinas, das atividades e interações na plataforma emitindo consultas diversas.”_
+
+**Diagrama de contexto**
+
+Seguindo, tivemos a etapa de criação do diagrama de contexto ou DFD de nível 0, para esse centralizamos todos os processos e tudo que fosse essencial para o funcionamento completo do sistema em um fluxograma.
+
 
 
 
