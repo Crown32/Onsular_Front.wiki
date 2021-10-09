@@ -145,4 +145,88 @@ Nesta etapa desenvolvemos mais especificadamente a estrutura de cada tabela decl
 
 E por último durante esta etapa de modelagem estrutural de nosso sistema, entramos com a declaração do dicionário de dados, que nele deixamos ainda mais claro os processos realizados com a entrada e saída de dados, nele foi colocada a lógica que será usada no processo de consulta das tabelas.
 
+* Descrição: Serviço que cadastra os alunos no sistema
+> OBTER E VALIDAR dados do aluno %dados cadastrais%
+> INSERIR NA tabAlunos
 
+
+* Descrição: Serviço que recebe os dados estruturais e funcionais da escola
+OBTER E VALIDAR dados da escola %Dados cadastrais%
+INSERIR NA tabEscolas
+OBTER E VALIDAR organização da escola %Informações da estrutura das turmas%
+INSERIR NA tabTurmas
+Descrição: Serviço que cadastra os professores
+
+OBTER E VALIDAR dados do professor %dados cadastrais%
+INSERIR NA tabProfessor
+
+
+Descrição: Serviço para inserir provas
+
+RECEBER conteúdo
+RECEBER nota total
+RECEBER matérias relacionadas
+RECEBER observações
+RECEBER anexo
+GERAR prova
+INSERIR NA tabProvas
+
+Descrição: Serviço para inserir materias
+
+RECEBER conteúdo
+RECEBER observações
+RECEBER anexo
+GERAR materia
+INSERIR NA tabMaterias
+
+Descrição: Serviço para inserir trabalhos/atividades
+
+RECEBER conteúdo
+RECEBER nota total
+RECEBER nome
+RECEBER observações
+RECEBER anexo
+GERAR prova
+INSERIR NA tabProvas
+
+Descrição: Serviço para inserir respostas de provas
+
+RECEBER E VALIDAR  resposta da prova
+CALCULAR nota total
+GERAR prova solucionada
+INSERIR NA tabProvas
+
+Descrição: Serviço para inserir respostas de tarefas
+
+RECEBER E VALIDAR  resposta da tarefas
+CALCULAR nota total
+GERAR tarefas solucionada
+INSERIR NA tabTarefas
+
+
+
+Descrição: Serviço para apresentar ao aluno suas notas
+
+OBTER E VALIDAR dados provas
+OBTER E VALIDAR dados tarefas
+OBTER E VALIDAR dados aluno
+GERAR relatório de notas
+EMITIR relatório
+
+Descrição: Serviço para emitir relatórios a escola
+
+OBTER E VALIDAR dados de alunos
+OBTER E VALIDAR dados de notas
+OBTER E VALIDAR dados de professores
+OBTER E VALIDAR dados de matérias
+GERAR relatório
+EMITIR relatório
+
+Descrição: Serviço para professores consultarem o sistema
+
+OBTER E VALIDAR dados de alunos
+OBTER E VALIDAR dados de notas
+OBTER E VALIDAR dados de professores
+OBTER E VALIDAR dados de matérias
+GERAR relatório
+EMITIR relatório
