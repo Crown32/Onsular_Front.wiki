@@ -113,7 +113,7 @@ E por último seguindo a analise estruturada criamos nossa lista de eventos para
 
 No desenvolvimento dos DFD’s criamos um fluxograma para cada processo declarado na lista de eventos acima, nele detalhamos mais profundamente de onde iram entrar e sair os dados que serão tratados no nosso sistema.
 
-![](https://github.com/Crown32/Onsular/blob/master/wiki_images/dfd%20para%20lista%20de%20eventos.png)
+<p align="center">![](https://github.com/Crown32/Onsular/blob/master/wiki_images/dfd%20para%20lista%20de%20eventos.png)</p>
 
 **Dicionário de dados**
 
