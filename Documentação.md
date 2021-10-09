@@ -99,7 +99,7 @@ _“O OTS visa auxiliar nas atividades acadêmicas de uma escola. Para isso irá
 
 Seguindo, tivemos a etapa de criação do diagrama de contexto ou DFD de nível 0, para esse centralizamos todos os processos e tudo que fosse essencial para o funcionamento completo do sistema em um fluxograma.
 
-![](https://github.com/Crown32/Onsular/blob/master/wiki_images/DFD%20-%20TCC.png)
+![](https://github.com/Crown32/Onsular/blob/master/wiki_images/DFD%20-%20TCC.jpg)
 
 **Lista de eventos**
 
