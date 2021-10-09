@@ -225,3 +225,5 @@ E por último durante esta etapa de modelagem estrutural de nosso sistema, entra
 
 # Links Importantes
 * https://mui.com/pt/components/drawers/
+* https://app.sqldbm.com/ -> App para criar a modelagem do postgres, mas não sei se vou usar mais talvez faça no mongoDB
+* https://www.mongodb.com/pt-br
