@@ -105,4 +105,13 @@ Seguindo, tivemos a etapa de criação do diagrama de contexto ou DFD de nível 
 
 E por último seguindo a analise estruturada criamos nossa lista de eventos para completar e enriquecer o DFD de nível 0, sendo a esta a baixo.
 
+![](https://github.com/Crown32/Onsular/blob/master/wiki_images/Table-Eventos.png)
+
+### Modelo Estrutural
+
+**DFD's individuais**
+
+No desenvolvimento dos DFD’s criamos um fluxograma para cada processo declarado na lista de eventos acima, nele detalhamos mais profundamente de onde iram entrar e sair os dados que serão tratados no nosso sistema.
+
+
 
