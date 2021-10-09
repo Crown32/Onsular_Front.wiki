@@ -1,1 +1,5 @@
 # Resumo
+
+Com a vinda da pandemia, ocorreu uma forte demanda para os processos virtuais, onde entre os mais importantes se encontram os estudos, e infelizmente não se havia boa estrutura em grande parte das instituições de ensino para tal EAD (Ensino a Distância), dessa forma nosso projeto busca melhorar a qualidade do sistema de ensino de escolas dando suporte e ferramentas adequadas,  para os alunos e professores, que sofreram bruscas mudanças com esse período tais como o grande crescimento dos estudos a distância, muitos alunos deixaram seus estudos de lado, alguns por falta de aulas adaptadas e pensadas para o modelo virtual. Nosso projeto visa facilitar a aprendizagem adaptando-a para o formato não presencial deixando o aluno mais confortável  para absorver e desenvolver o aprendizado, assim criando um processo mais moderno e convidativo para os estudos. Optamos por criar uma  plataforma  de  estudos  completa,  com  suporte,  aulas  monitoradas, grupos de estudo, ambientes interativos como quadros para sketchs, ferramentas para chamadas de vídeo e cursos para o auxilio nos estudos. 
+
+Palavras-chave: EAD, estudos, aprendizado, pandêmia.
