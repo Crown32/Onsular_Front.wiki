@@ -113,5 +113,36 @@ E por último seguindo a analise estruturada criamos nossa lista de eventos para
 
 No desenvolvimento dos DFD’s criamos um fluxograma para cada processo declarado na lista de eventos acima, nele detalhamos mais profundamente de onde iram entrar e sair os dados que serão tratados no nosso sistema.
 
+![](https://github.com/Crown32/Onsular/blob/master/wiki_images/dfd%20para%20lista%20de%20eventos.png)
+
+**Dicionário de dados**
+
+Nesta etapa desenvolvemos mais especificadamente a estrutura de cada tabela declarada nos DFD’s individuais, para que seja de maior entendimento a estrutura do sistema, por aqui podemos ver quais atributos serão utilizados e quais as relações entre as tabelas do banco.
+
+* tabAluno = %Representa a tabela dos alunos%
+  @MATRICULA+NOME+E-MAIL+tabTurma+tabTarefas+tabProvas;
+
+* tabTurma = %Representa a turma dos alunos%
+  @COD_TURMA+tabAlunos+tabProfessores+tabTarefas+tabProvas+tabMaterias
+
+* tabProfessor = %Representa a tabela dos professores%
+  @CPF+NOME+E-MAIL+tabTarefas+tabProvas+tabMaterias+tabAlunos+tabTurmas;
+
+* tabEscolas = %Representa a tabela da escola%
+  @CODIGO_ESCOLA+NOME+tabAlunos+tabProfessores+tabTurmas;
+
+* tabTarefas = %Representa tabela das atividades e trabalhos%
+  @COD_TAREFA+NOME+NOTA_TOTAL+[NOTA_ALCANCADA]+CONTEUDO+[ANEXO]+
+  RESPOSTAS_PROF+[RESPOSTAS_ALUNO]
+
+* tabProvas = %Representa a tablea das provas%
+  @COD_PROVA+[tabMaterias]+CONTEUDO+NOTA_TOTAL+[NOTA_ALCANCADA]+[OBSERVACOES][ANEXO]+RESPOSTAS_PROF[RESPOSTAS_ALUNO]
+
+* tabMaterias = %Representa a tabela das matérias passadas pelos professores%
+  @COD_MATERIA+CONTEUDO+[ANEXO]+[OBSERVACOES]+[COMENTARIOS]
+
+**Especificação de processo**
+
+E por último durante esta etapa de modelagem estrutural de nosso sistema, entramos com a declaração do dicionário de dados, que nele deixamos ainda mais claro os processos realizados com a entrada e saída de dados, nele foi colocada a lógica que será usada no processo de consulta das tabelas.
 
 
