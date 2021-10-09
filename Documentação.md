@@ -120,26 +120,26 @@ No desenvolvimento dos DFD’s criamos um fluxograma para cada processo declarad
 Nesta etapa desenvolvemos mais especificadamente a estrutura de cada tabela declarada nos DFD’s individuais, para que seja de maior entendimento a estrutura do sistema, por aqui podemos ver quais atributos serão utilizados e quais as relações entre as tabelas do banco.
 
 * tabAluno = %Representa a tabela dos alunos%\
-  @MATRICULA+NOME+E-MAIL+tabTurma+tabTarefas+tabProvas;
+`  @MATRICULA+NOME+E-MAIL+tabTurma+tabTarefas+tabProvas;`
 
 * tabTurma = %Representa a turma dos alunos%\
-  @COD_TURMA+tabAlunos+tabProfessores+tabTarefas+tabProvas+tabMaterias
+`  @COD_TURMA+tabAlunos+tabProfessores+tabTarefas+tabProvas+tabMaterias`
 
 * tabProfessor = %Representa a tabela dos professores%\
-  @CPF+NOME+E-MAIL+tabTarefas+tabProvas+tabMaterias+tabAlunos+tabTurmas;
+`  @CPF+NOME+E-MAIL+tabTarefas+tabProvas+tabMaterias+tabAlunos+tabTurmas;`
 
 * tabEscolas = %Representa a tabela da escola%\
-  @CODIGO_ESCOLA+NOME+tabAlunos+tabProfessores+tabTurmas;
+`  @CODIGO_ESCOLA+NOME+tabAlunos+tabProfessores+tabTurmas;`
 
 * tabTarefas = %Representa tabela das atividades e trabalhos%\
-  @COD_TAREFA+NOME+NOTA_TOTAL+[NOTA_ALCANCADA]+CONTEUDO+[ANEXO]+
-  RESPOSTAS_PROF+[RESPOSTAS_ALUNO]
+`  @COD_TAREFA+NOME+NOTA_TOTAL+[NOTA_ALCANCADA]+CONTEUDO+[ANEXO]+`
+  `RESPOSTAS_PROF+[RESPOSTAS_ALUNO]`
 
 * tabProvas = %Representa a tablea das provas%\
-  @COD_PROVA+[tabMaterias]+CONTEUDO+NOTA_TOTAL+[NOTA_ALCANCADA]+[OBSERVACOES][ANEXO]+RESPOSTAS_PROF[RESPOSTAS_ALUNO]
+`  @COD_PROVA+[tabMaterias]+CONTEUDO+NOTA_TOTAL+[NOTA_ALCANCADA]+[OBSERVACOES][ANEXO]+RESPOSTAS_PROF[RESPOSTAS_ALUNO]`
 
 * tabMaterias = %Representa a tabela das matérias passadas pelos professores%\
-  @COD_MATERIA+CONTEUDO+[ANEXO]+[OBSERVACOES]+[COMENTARIOS]
+`  @COD_MATERIA+CONTEUDO+[ANEXO]+[OBSERVACOES]+[COMENTARIOS]`
 
 **Especificação de processo**
 
@@ -147,18 +147,18 @@ E por último durante esta etapa de modelagem estrutural de nosso sistema, entra
 
 * Descrição: Serviço que cadastra os alunos no sistema\
 `  OBTER E VALIDAR dados do aluno %dados cadastrais%`\
-  `INSERIR NA tabAlunos`\
+  `INSERIR NA tabAlunos`
 
 
 * Descrição: Serviço que recebe os dados estruturais e funcionais da escola\
   `OBTER E VALIDAR dados da escola %Dados cadastrais%`\
   `INSERIR NA tabEscolas`\
   `OBTER E VALIDAR organização da escola %Informações da estrutura das turmas%`\
-  `INSERIR NA tabTurmas`\
+  `INSERIR NA tabTurmas`
 
 * Descrição: Serviço que cadastra os professores\
   `OBTER E VALIDAR dados do professor %dados cadastrais%`\
-  `INSERIR NA tabProfessor`\
+  `INSERIR NA tabProfessor`
 
 
 * Descrição: Serviço para inserir provas\
@@ -168,14 +168,14 @@ E por último durante esta etapa de modelagem estrutural de nosso sistema, entra
   `RECEBER observações`\
   `RECEBER anexo`\
   `GERAR prova`\
-  `INSERIR NA tabProvas`\
+  `INSERIR NA tabProvas`
 
 * Descrição: Serviço para inserir materias\
   `RECEBER conteúdo`\
   `RECEBER observações`\
   `RECEBER anexo`\
   `GERAR materia`\
-  `INSERIR NA tabMaterias`\
+  `INSERIR NA tabMaterias`
 
 * Descrição: Serviço para inserir trabalhos/atividades\
   `RECEBER conteúdo`\
@@ -184,19 +184,19 @@ E por último durante esta etapa de modelagem estrutural de nosso sistema, entra
   `RECEBER observações`\
   `RECEBER anexo`\
   `GERAR prova`\
-  `INSERIR NA tabProvas`\
+  `INSERIR NA tabProvas`
 
 * Descrição: Serviço para inserir respostas de provas\
   `RECEBER E VALIDAR  resposta da prova`\
   `CALCULAR nota total`\
   `GERAR prova solucionada`\
-  `INSERIR NA tabProvas`\
+  `INSERIR NA tabProvas`
 
 * Descrição: Serviço para inserir respostas de tarefas\
   `RECEBER E VALIDAR  resposta da tarefas`\
   `CALCULAR nota total`\
   `GERAR tarefas solucionada`\
-  `INSERIR NA tabTarefas`\
+  `INSERIR NA tabTarefas`
 
 
 
@@ -205,7 +205,7 @@ E por último durante esta etapa de modelagem estrutural de nosso sistema, entra
   `OBTER E VALIDAR dados tarefas`\
   `OBTER E VALIDAR dados aluno`\
   `GERAR relatório de notas`\
-  `EMITIR relatório`\
+  `EMITIR relatório`
 
 * Descrição: Serviço para emitir relatórios a escola\
   `OBTER E VALIDAR dados de alunos`\
@@ -213,7 +213,7 @@ E por último durante esta etapa de modelagem estrutural de nosso sistema, entra
   `OBTER E VALIDAR dados de professores`\
   `OBTER E VALIDAR dados de matérias`\
   `GERAR relatório`\
-  `EMITIR relatório`\
+  `EMITIR relatório`
 
 * Descrição: Serviço para professores consultarem o sistema\
   `OBTER E VALIDAR dados de alunos`\
@@ -221,4 +221,4 @@ E por último durante esta etapa de modelagem estrutural de nosso sistema, entra
   `OBTER E VALIDAR dados de professores`\
   `OBTER E VALIDAR dados de matérias`\
   `GERAR relatório`\
-  `EMITIR relatório`\
+  `EMITIR relatório`
